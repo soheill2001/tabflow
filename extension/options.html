@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TabFlow — Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="brand">
+        <span class="logo">⧉</span>
+        <div>
+          <h1>TabFlow Settings</h1>
+          <p class="subtitle">Preferences</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Startup</h2>
+      <label class="toggle">
+        <input type="checkbox" id="auto-restore" />
+        <span>Auto-restore last session on browser start</span>
+      </label>
+      <p class="desc">Restores your last opened session when Chrome starts.</p>
+      <p class="status" id="settings-status"></p>
+    </section>
+
+    <section class="card">
+      <h2>About</h2>
+      <p class="desc">
+        TabFlow is free and open source. Sessions stay in your browser
+        (<code>chrome.storage</code>). Nothing is sent to external servers.
+      </p>
+      <p class="desc">
+        Source:
+        <a class="link" href="https://github.com/soheill2001/tabflow" target="_blank" rel="noopener">github.com/soheill2001/tabflow</a>
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>TabFlow v1.0 · free &amp; open source</p>
+    </footer>
+  </main>
+
+  <script type="module" src="dist/options.js"></script>
+</body>
+</html>

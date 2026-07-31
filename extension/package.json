@@ -1,0 +1,17 @@
+{
+  "name": "tabflow-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TabFlow — free Chrome tab and session manager",
+  "author": "Soheil Salehi <salehi.soheil79@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TabFlow</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="logo">⧉</span>
+      <div>
+        <h1>TabFlow</h1>
+        <p class="subtitle" id="tab-count">Loading…</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="actions">
+    <button type="button" id="save-btn" class="btn btn-primary">Save current session</button>
+    <p class="hint" id="save-hint"></p>
+  </section>
+
+  <section class="sessions">
+    <h2>Saved sessions</h2>
+    <ul id="session-list" class="session-list"></ul>
+    <p class="empty" id="empty-state">No sessions saved yet.</p>
+  </section>
+
+  <section class="pro-panel">
+    <div class="row pro-row">
+      <label class="toggle" id="auto-restore-row">
+        <input type="checkbox" id="auto-restore" />
+        <span>Auto-restore on browser start</span>
+      </label>
+      <button type="button" id="options-btn" class="btn btn-secondary btn-small">Settings</button>
+    </div>
+    <p class="hint" id="status-hint"></p>
+  </section>
+
+  <footer class="footer">
+    <span>TabFlow · free &amp; open source</span>
+  </footer>
+
+  <script type="module" src="dist/popup.js"></script>
+</body>
+</html>

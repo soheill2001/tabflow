@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TabFlow — Free Chrome Tab & Session Manager</title>
+  <meta name="description" content="Free open-source Chrome extension to save, restore, and export browser tab sessions with tab groups." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <header class="hero-gradient border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-6 py-16 text-center">
+      <p class="text-emerald-400 text-sm font-medium tracking-wide uppercase mb-4">Free · Open source · MIT</p>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">TabFlow</h1>
+      <p class="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
+        Save tab groups and full sessions, restore in one click, export as JSON or HTML — all features free.
+      </p>
+      <a href="https://github.com/soheill2001/tabflow" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-semibold px-8 py-3 rounded-lg text-lg transition">
+        View on GitHub
+      </a>
+      <p class="text-slate-500 text-sm mt-4">Load unpacked in Chrome — no store fee, no account</p>
+    </div>
+  </header>
+
+  <section class="max-w-5xl mx-auto px-6 py-16">
+    <h2 class="text-2xl font-bold mb-8 text-center">Features</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <h3 class="font-semibold mb-2">Save tab groups</h3>
+        <p class="text-slate-400 text-sm">Capture every window, tab group, URL, title, and pinned state.</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <h3 class="font-semibold mb-2">One-click restore</h3>
+        <p class="text-slate-400 text-sm">Rebuild your workspace after a crash or restart.</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <h3 class="font-semibold mb-2">Export &amp; sync labels</h3>
+        <p class="text-slate-400 text-sm">Export JSON/HTML, sync labels via Chrome sync, auto-restore on startup.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-3xl mx-auto px-6 pb-16">
+    <h2 class="text-2xl font-bold mb-8 text-center">Install from GitHub</h2>
+    <ol class="text-slate-300 space-y-3 text-sm list-decimal list-inside">
+      <li>Open <a href="https://github.com/soheill2001/tabflow" class="text-emerald-400 underline">github.com/soheill2001/tabflow</a> → <strong>Code → Download ZIP</strong>.</li>
+      <li>Unzip the archive.</li>
+      <li>Open <code class="text-emerald-400">chrome://extensions</code> → enable <strong>Developer mode</strong>.</li>
+      <li>Click <strong>Load unpacked</strong> and select the <code class="text-emerald-400">extension/</code> folder (contains <code>manifest.json</code>).</li>
+    </ol>
+    <p class="text-slate-500 text-sm mt-6 text-center">
+      Full docs in the repo <a href="https://github.com/soheill2001/tabflow#readme" class="text-emerald-400 underline">README</a>.
+    </p>
+  </section>
+
+  <section class="max-w-3xl mx-auto px-6 pb-16">
+    <h2 class="text-2xl font-bold mb-8 text-center">Privacy</h2>
+    <p class="text-slate-400 text-sm text-center">
+      Sessions stay in <code>chrome.storage</code> on your machine. No accounts, no payments, no telemetry.
+      See the <a href="privacy.html" class="text-emerald-400 underline">Privacy Policy</a>.
+    </p>
+  </section>
+
+  <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+    <p>
+      TabFlow · MIT ·
+      <a href="https://github.com/soheill2001/tabflow" class="text-emerald-400 underline">GitHub</a>
+      ·
+      <a href="privacy.html" class="text-emerald-400 underline">Privacy</a>
+      ·
+      <a href="mailto:salehi.soheil79@gmail.com" class="text-emerald-400 underline">Contact</a>
+    </p>
+  </footer>
+</body>
+</html>

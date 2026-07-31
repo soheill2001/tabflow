@@ -1,0 +1,305 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 13px;
+  color: #e2e8f0;
+  background: #0f172a;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 10px;
+  border-bottom: 1px solid #1e293b;
+  background: linear-gradient(135deg, #0f172a, #1e3a5f);
+}
+
+.brand {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  line-height: 1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #94a3b8;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #334155;
+  color: #cbd5e1;
+}
+
+.badge.pro {
+  background: #065f46;
+  color: #6ee7b7;
+}
+
+.actions,
+.sessions,
+.pro-panel {
+  padding: 12px 16px;
+}
+
+.sessions {
+  border-top: 1px solid #1e293b;
+}
+
+.pro-panel {
+  border-top: 1px solid #1e293b;
+  background: #0b1220;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #10b981;
+  color: #042f2e;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #34d399;
+}
+
+.btn-secondary {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #334155;
+}
+
+.btn-small {
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 6px;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.hint.warn {
+  color: #fbbf24;
+}
+
+.session-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.session-item {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.session-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.session-name {
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.session-detail {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.session-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.empty {
+  margin: 0;
+  font-size: 12px;
+  color: #64748b;
+  text-align: center;
+  padding: 12px 0;
+}
+
+.empty.hidden,
+.session-list:not(:empty) + .empty {
+  display: none;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.field span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 12px;
+  font-family: ui-monospace, monospace;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.link {
+  font-size: 11px;
+  color: #34d399;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.toggle input {
+  accent-color: #10b981;
+}
+
+.pro-lock {
+  margin-left: auto;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #6ee7b7;
+  background: #064e3b;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.footer {
+  padding: 8px 16px 12px;
+  border-top: 1px solid #1e293b;
+  font-size: 10px;
+  color: #64748b;
+  text-align: center;
+}
+
+.restore-btn {
+  background: #0f766e;
+  color: #ecfdf5;
+}
+
+.export-btn {
+  background: #1d4ed8;
+  color: #eff6ff;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #f87171;
+  border: 1px solid #7f1d1d;
+}
+
+.labels-btn {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+.pro-row {
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.session-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+  align-items: center;
+}
+
+.label-badge {
+  font-size: 10px;
+  background: #064e3b;
+  color: #6ee7b7;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+.sync-hint {
+  font-size: 10px;
+  color: #64748b;
+}

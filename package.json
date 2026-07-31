@@ -1,0 +1,22 @@
+{
+  "name": "tabflow-chrome-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TabFlow — free open-source Chrome tab & session manager (MV3)",
+  "author": "Soheil Salehi <salehi.soheil79@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soheill2001/tabflow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/soheill2001/tabflow/issues"
+  },
+  "homepage": "https://github.com/soheill2001/tabflow#readme",
+  "scripts": {
+    "build": "npm run build --prefix extension",
+    "watch": "npm run watch --prefix extension",
+    "clean": "npm run clean --prefix extension",
+    "package": "powershell -ExecutionPolicy Bypass -File scripts/package.ps1"
+  }
+}
