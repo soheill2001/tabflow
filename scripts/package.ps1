@@ -1,11 +1,11 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-  Build TabFlow Chrome extension and package a Chrome Web Store zip.
+  Build TabFlow Chrome extension and package a release zip.
 
 .DESCRIPTION
   1. npm install + tsc in extension/
-  2. Generate PNG icons if missing
+  2. Create PNG icons if missing
   3. Copy runtime files to dist/tabflow-store/
   4. Zip to ../dist/tabflow-v{version}.zip
 
@@ -74,7 +74,7 @@ function Ensure-Icons {
         $accent.Dispose()
         $accentDim.Dispose()
         $ink.Dispose()
-        Write-Host "Generated $path"
+        Write-Host "Created $path"
     }
 }
 

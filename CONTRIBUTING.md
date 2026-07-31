@@ -20,4 +20,4 @@ Load `extension/` as an unpacked extension in Chrome (`chrome://extensions` → 
 
 ## Scope
 
-TabFlow is intentionally small: session save/restore/export. Prefer simple fixes over new frameworks or payment systems.
+TabFlow is intentionally small: session save/restore/export. Prefer simple, focused changes.

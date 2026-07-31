@@ -1,5 +1,5 @@
 # TabFlow extension icons
 
-`package.ps1` generates `icon16.png`, `icon48.png`, and `icon128.png` (stacked-tab motif on slate/teal).
+Includes `icon16.png`, `icon48.png`, and `icon128.png`.
 
-You may replace these with custom branded artwork before Chrome Web Store submission; keep the same filenames and sizes.
+`scripts/package.ps1` can regenerate these PNGs if they are missing. You can replace them with your own artwork; keep the same filenames and sizes.

@@ -124,28 +124,6 @@ Details: [`landing/privacy.html`](landing/privacy.html)
 
 ---
 
-## Publish this repo on GitHub (for you)
-
-1. Create a **public** repository named `tabflow` at https://github.com/new (owner: `soheill2001`).
-2. From this folder:
-
-```bash
-cd path/to/01-chrome-extension
-git init
-git add .
-git commit -m "Initial release: TabFlow free Chrome session manager"
-git branch -M main
-git remote add origin https://github.com/soheill2001/tabflow.git
-git push -u origin main
-```
-
-3. On the repo page, add a short description:  
-   `Free Chrome extension to save & restore tab sessions with tab groups`
-4. (Optional) Create a **Release**, attach `dist/tabflow-v1.0.0.zip` from `npm run package`, and mention “Download → Load unpacked → select extension folder”.
-5. (Optional) Enable **GitHub Pages**: copy `landing/` files into `docs/`, then Settings → Pages → `/docs`.
-
----
-
 ## Troubleshooting
 
 | Problem | Fix |
